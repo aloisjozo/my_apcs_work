@@ -9,3 +9,5 @@ public class MagicEightBallTest
 		System.out.println(aloissQuestion.ask(s));
 	}
 }
+
+

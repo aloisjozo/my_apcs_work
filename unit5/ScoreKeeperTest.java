@@ -12,8 +12,6 @@ public class ScoreKeeperTest
 		System.out.println("Oh gosh they're about to score again!");
 		worstScoreKeeperEvah.scoreNormal();
 		System.out.println("they have " + worstScoreKeeperEvah.getScore() + " points now...");
-		
-		
-		
+				
 	}
 }
